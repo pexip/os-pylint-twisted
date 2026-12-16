@@ -2,19 +2,23 @@ Source: pylint-twisted
 Section: python
 Priority: optional
 Maintainer: Pexip AS <packaging@pexip.com>
-Build-Depends: debhelper (>= 11), dh-python, python3-all,
-               python3-setuptools,
-               python3-astroid,
-               python3-pytest,
-               python3-toml,
-               python3-twisted,
-               pylint,
+Build-Depends:
+    debhelper-compat (= 11),
+    dh-python,
+    pybuild-plugin-pyproject,
+    python3-poetry-core,
+    python3-all,
+    python3-astroid,
+    python3-pytest,
+    python3-toml,
+    python3-twisted,
+    pylint,
 Standards-Version: 4.1.3
 Homepage: https://github.com/pexip/pylint-twisted
 
 Package: python3-pylint-twisted
 Architecture: all
-Depends: ${python3:Depends}, ${misc:Depends}, python3-twisted
+Depends: ${python3:Depends}, ${misc:Depends}
 Description: pylint plugin for twisted (Python 3)
  pylint-twisted is Pylint plugin for improving code analysis when editing code
   using Twisted. Inspired by pylint-django.
